@@ -3,9 +3,9 @@
 <p align="center"><strong>Building the foundations of software.</strong><br />Browser engines · language tools · local decision systems · Linux infrastructure</p>
 
 <p align="center">
-  <a href="https://giphy.com/gifs/3og0Izwsge3Ub0Ccog"><img src="https://media4.giphy.com/media/3og0Izwsge3Ub0Ccog/giphy.gif" alt="Animated night lake" width="280" /></a>
-  <a href="https://giphy.com/gifs/moon-reflection-bloodmoon-3b8GBLHR6h1SccxzyI"><img src="https://media4.giphy.com/media/3b8GBLHR6h1SccxzyI/giphy.gif" alt="Moonlight reflecting on water" width="280" /></a>
-  <a href="https://giphy.com/gifs/friendsoffriends-3gNIIGg6XBFiU"><img src="https://media4.giphy.com/media/3gNIIGg6XBFiU/giphy.gif" alt="Animated stormy sea" width="280" /></a>
+  <a href="https://giphy.com/gifs/3og0Izwsge3Ub0Ccog"><img src="https://media4.giphy.com/media/3og0Izwsge3Ub0Ccog/giphy.gif" alt="Animated night lake" height="160" /></a>
+  <a href="https://giphy.com/gifs/moon-reflection-bloodmoon-3b8GBLHR6h1SccxzyI"><img src="https://media4.giphy.com/media/3b8GBLHR6h1SccxzyI/giphy.gif" alt="Moonlight reflecting on water" height="160" /></a>
+  <a href="https://giphy.com/gifs/friendsoffriends-3gNIIGg6XBFiU"><img src="https://media4.giphy.com/media/3gNIIGg6XBFiU/giphy.gif" alt="Animated stormy sea" height="160" /></a>
 </p>
 
 <p align="center">

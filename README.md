@@ -22,7 +22,18 @@
 
 ## `01` / SYSTEMS MAP
 
-Centrion builds software from the layers closest to the machine upward: runtime infrastructure, language tooling, decision systems, and a browser engine. The projects below are in development; their pages describe current scope and release status.
+<table>
+  <tr>
+    <td width="68%" valign="middle" bgcolor="#0b0b0d">
+      <p>Centrion builds software from the layers closest to the machine upward: runtime infrastructure, language tooling, decision systems, and a browser engine. The projects below are in development; their pages describe current scope and release status.</p>
+      <p><code>RUNTIME</code> <code>LANGUAGE TOOLS</code> <code>LOCAL SYSTEMS</code> <code>INFRASTRUCTURE</code></p>
+    </td>
+    <td width="32%" valign="middle" align="center" bgcolor="#050505">
+      <a href="https://giphy.com/gifs/HostDime-servers-hostdime-server-cabinet-oicNvAdl2lIY8gt4G6"><img src="https://media.giphy.com/media/oicNvAdl2lIY8gt4G6/200.gif" alt="Server racks by HostDime on GIPHY" width="100%" /></a>
+      <br /><sub>SERVER INFRASTRUCTURE</sub>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -71,7 +82,18 @@ Centrion builds software from the layers closest to the machine upward: runtime 
   <img src="https://skillicons.dev/icons?i=swift,dart,php,ruby,elixir,lua,bash,html,css&theme=dark" alt="Swift, Dart, PHP, Ruby, Elixir, Lua, Bash, HTML, and CSS" />
 </p>
 
-<p align="center"><code>RUST</code> <code>GO</code> <code>ONNX</code> <code>CRANELIFT</code> <code>QEMU</code> <code>OCI</code> <code>LINUX</code> <code>SQL</code></p>
+<table>
+  <tr>
+    <td width="68%" valign="middle">
+      <p align="center"><code>RUST</code> <code>GO</code> <code>ONNX</code> <code>CRANELIFT</code> <code>QEMU</code> <code>OCI</code> <code>LINUX</code> <code>SQL</code></p>
+      <p align="center"><sub>RUNTIME ENGINEERING&nbsp; / &nbsp;GLOBAL CONNECTIVITY&nbsp; / &nbsp;SYSTEMS DESIGN</sub></p>
+    </td>
+    <td width="32%" valign="middle" align="center" bgcolor="#0b0b0d">
+      <a href="https://giphy.com/gifs/datacenter-server-room-night-WTO8QA0mX2Cfw5vhkp"><img src="https://media.giphy.com/media/WTO8QA0mX2Cfw5vhkp/200.gif" alt="Rotating globe and cloud network by PlusLayer on GIPHY" width="180" /></a>
+      <br /><sub>GLOBAL NETWORK</sub>
+    </td>
+  </tr>
+</table>
 
 ## `03` / PUBLIC REPOSITORY
 
@@ -88,12 +110,6 @@ Centrion builds software from the layers closest to the machine upward: runtime 
 ## `04` / PUZZLE CHAMBER
 
 <p align="center"><code>PATTERN RECOGNITION&nbsp; / &nbsp;LOGIC&nbsp; / &nbsp;CIPHERS&nbsp; / &nbsp;DEDUCTION</code></p>
-
-<p align="center">
-  <a href="https://giphy.com/gifs/EntertheDarkWeb-dark-web-thedarkweb-enterthedarkweb-VHWJrNYdzRkIvu6txF"><img src="https://media4.giphy.com/media/VHWJrNYdzRkIvu6txF/200w.gif" alt="Dark Web digital rain animation" width="32%" /></a>
-  <a href="https://giphy.com/gifs/skull-glitching-glowing-eyes-ODu51s0ck35EKI0qnH"><img src="https://media4.giphy.com/media/ODu51s0ck35EKI0qnH/200w.gif" alt="Monochrome glitch skull animation" width="32%" /></a>
-  <a href="https://giphy.com/gifs/glitch-aesthetic-encryption-cyber-security-26u4iAWHVEtq3KLao"><img src="https://media4.giphy.com/media/26u4iAWHVEtq3KLao/giphy-downsized.gif" alt="Black and white cybersecurity glitch animation" width="32%" /></a>
-</p>
 
 <details>
   <summary><strong>PUZZLE 01 — SIGNAL SEQUENCE</strong> &nbsp; <code>1 · 11 · 21 · 1211 · 111221 · ?</code></summary>

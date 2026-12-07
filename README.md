@@ -1,20 +1,22 @@
 <h1 align="center">C E N T R I O N</h1>
 
-<p align="center"><code>SYSTEMS LAB&nbsp; / &nbsp;ENGINEERING FROM FIRST PRINCIPLES</code></p>
-
-<p align="center"><strong>Building the foundations of software.</strong><br />Browser engines · language tools · local decision systems · Linux infrastructure</p>
-
-<p align="center">
-  <a href="https://giphy.com/gifs/space-black-holes-gravitational-waves-l4KibM38zZ0fCsXF6"><img src="https://media4.giphy.com/media/l4KibM38zZ0fCsXF6/giphy.gif" alt="MIT black hole animation" width="100%" /></a>
-</p>
-
-<p align="center"><code>INDEPENDENT ENGINEERING</code> &nbsp; <code>FIVE SYSTEMS IN DEVELOPMENT</code> &nbsp; <code>ONE PUBLIC TOOLKIT</code></p>
-
-<p align="center">
-  <a href="https://centrion.org"><img src="https://img.shields.io/badge/WEB-CENTRION.ORG-111318?style=for-the-badge&logo=firefoxbrowser&logoColor=E5E7EB" alt="Centrion website" /></a>
-  <a href="https://centrion.org/projects"><img src="https://img.shields.io/badge/PROJECTS-05-111318?style=for-the-badge&logo=github&logoColor=E5E7EB" alt="Five projects" /></a>
-  <a href="https://github.com/centrion-llc/CryptXT"><img src="https://img.shields.io/badge/OPEN_SOURCE-CRYPTXT-111318?style=for-the-badge&logo=rust&logoColor=E5E7EB" alt="CryptXT open source repository" /></a>
-</p>
+<table>
+  <tr>
+    <td width="62%" valign="middle" bgcolor="#0b0b0d">
+      <p><code>SYSTEMS LAB&nbsp; / &nbsp;ENGINEERING FROM FIRST PRINCIPLES</code></p>
+      <p><strong>Building the foundations of software.</strong><br />Browser engines · language tools · local decision systems · Linux infrastructure</p>
+      <p><code>INDEPENDENT ENGINEERING</code><br /><code>FIVE SYSTEMS IN DEVELOPMENT</code><br /><code>ONE PUBLIC TOOLKIT</code></p>
+      <p>
+        <a href="https://centrion.org"><img src="https://img.shields.io/badge/WEB-CENTRION.ORG-111318?style=for-the-badge&logo=firefoxbrowser&logoColor=E5E7EB" alt="Centrion website" /></a>
+        <a href="https://centrion.org/projects"><img src="https://img.shields.io/badge/PROJECTS-05-111318?style=for-the-badge&logo=github&logoColor=E5E7EB" alt="Five projects" /></a>
+        <a href="https://github.com/centrion-llc/CryptXT"><img src="https://img.shields.io/badge/OPEN_SOURCE-CRYPTXT-111318?style=for-the-badge&logo=rust&logoColor=E5E7EB" alt="CryptXT open source repository" /></a>
+      </p>
+    </td>
+    <td width="38%" valign="middle" bgcolor="#050505">
+      <a href="https://giphy.com/gifs/void-black-hole-blackhole-PkKzNQjwPy7GvxZbfe"><img src="https://media4.giphy.com/media/PkKzNQjwPy7GvxZbfe/200w.gif" alt="Monochrome black hole animation by xponentialdesign on GIPHY" width="100%" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -71,11 +73,6 @@ Centrion builds software from the layers closest to the machine upward: runtime 
 
 <p align="center"><code>RUST</code> <code>GO</code> <code>ONNX</code> <code>CRANELIFT</code> <code>QEMU</code> <code>OCI</code> <code>LINUX</code> <code>SQL</code></p>
 
-<p align="center">
-  <a href="https://giphy.com/gifs/EntertheDarkWeb-dark-web-thedarkweb-enterthedarkweb-VHWJrNYdzRkIvu6txF"><img src="https://media4.giphy.com/media/VHWJrNYdzRkIvu6txF/200w.gif" alt="Dark Web digital rain animation" width="49%" /></a>
-  <a href="https://giphy.com/gifs/skull-glitching-glowing-eyes-ODu51s0ck35EKI0qnH"><img src="https://media4.giphy.com/media/ODu51s0ck35EKI0qnH/200w.gif" alt="Monochrome glitch skull animation" width="49%" /></a>
-</p>
-
 ## `03` / PUBLIC REPOSITORY
 
 <table>
@@ -88,11 +85,14 @@ Centrion builds software from the layers closest to the machine upward: runtime 
   </tr>
 </table>
 
-## `04` / HUMAN ATTACK SURFACE
+## `04` / PUZZLE CHAMBER
+
+<p align="center"><code>PATTERN RECOGNITION&nbsp; / &nbsp;LOGIC&nbsp; / &nbsp;CIPHERS&nbsp; / &nbsp;DEDUCTION</code></p>
 
 <p align="center">
-  <a href="https://giphy.com/gifs/benmarriott-chess-bishop-3o85xvnSxCKJZaSYmI"><img src="https://media4.giphy.com/media/3o85xvnSxCKJZaSYmI/200.gif" alt="Animated chess strategy" width="49%" /></a>
-  <a href="https://giphy.com/gifs/instapage-ab-testing-local-maximum-3oKIPdGKd7Abpadqfu"><img src="https://media4.giphy.com/media/3oKIPdGKd7Abpadqfu/200.gif" alt="Animated black and white maze" width="49%" /></a>
+  <a href="https://giphy.com/gifs/EntertheDarkWeb-dark-web-thedarkweb-enterthedarkweb-VHWJrNYdzRkIvu6txF"><img src="https://media4.giphy.com/media/VHWJrNYdzRkIvu6txF/200w.gif" alt="Dark Web digital rain animation" width="32%" /></a>
+  <a href="https://giphy.com/gifs/skull-glitching-glowing-eyes-ODu51s0ck35EKI0qnH"><img src="https://media4.giphy.com/media/ODu51s0ck35EKI0qnH/200w.gif" alt="Monochrome glitch skull animation" width="32%" /></a>
+  <a href="https://giphy.com/gifs/glitch-aesthetic-encryption-cyber-security-26u4iAWHVEtq3KLao"><img src="https://media4.giphy.com/media/26u4iAWHVEtq3KLao/giphy-downsized.gif" alt="Black and white cybersecurity glitch animation" width="32%" /></a>
 </p>
 
 <details>
